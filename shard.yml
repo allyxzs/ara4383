@@ -1,0 +1,7 @@
+name: ara4383
+version: 1.0.0
+description: ARA 4383 Guide Film Criticism screen agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
